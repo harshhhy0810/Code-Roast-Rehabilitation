@@ -1,0 +1,15 @@
+{
+  "name": "api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/functions/*.js",
+  "scripts": {
+    "start": "func start"
+  },
+  "dependencies": {
+    "@azure-rest/ai-vision-image-analysis": "^1.0.0-beta.3",
+    "@azure/functions": "^4.0.0",
+    "microsoft-cognitiveservices-speech-sdk": "^1.35.0",
+    "openai": "^4.0.0"
+  }
+}

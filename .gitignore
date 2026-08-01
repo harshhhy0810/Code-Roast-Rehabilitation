@@ -1,0 +1,19 @@
+# Local Settings & API Keys (CRITICAL!)
+api/local.settings.json
+.env
+*.env.local
+
+# Node dependencies
+node_modules/
+api/node_modules/
+
+# Azure & Editor files
+.vscode/
+.azure/
+.swa/
+
+# Logs & OS System Files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

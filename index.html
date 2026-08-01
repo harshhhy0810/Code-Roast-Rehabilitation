@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Code Roast & Rehabilitation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Floating Animated Background Orbs -->
+  <div class="background-blobs">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <div class="container">
+    <header>
+      <h1>🔥 Code Roast & Rehabilitation</h1>
+      <p>The Brutal Dev Companion powered by Azure AI</p>
+    </header>
+
+    <div class="grid">
+      <!-- COLUMN 1: INPUT -->
+      <section class="card">
+        <h2>1. Drop Your Code or Image</h2>
+        <textarea id="codeInput" placeholder="Paste your code snippet here..."></textarea>
+        
+        <div class="file-upload-wrapper">
+          <label>Or upload a screenshot of your code:</label>
+          <input type="file" id="imageInput" accept="image/*" />
+        </div>
+
+        <button id="roastBtn">🔥 Roast & Rehab Me!</button>
+      </section>
+
+      <!-- COLUMN 2: OUTPUT -->
+      <section class="card">
+        <h2>2. The Verdict</h2>
+        <div id="badgeContainer" class="badge">Awaiting Code...</div>
+
+        <div class="roast-box">
+          <h3>Savage Roast 🎙️</h3>
+          <p id="roastText">Submit code or an image to hear the roast!</p>
+          <audio id="roastAudio" controls style="display: none;"></audio>
+        </div>
+
+        <div class="rehab-box">
+          <h3>Clean Refactored Code ✨</h3>
+          <pre><code id="cleanCode">// Your clean code will appear here...</code></pre>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
